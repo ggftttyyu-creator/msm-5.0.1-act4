@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="altbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#03121c"/>
+      <stop offset="45%" stop-color="#0a2c40"/>
+      <stop offset="100%" stop-color="#051a26"/>
+    </linearGradient>
+    <linearGradient id="altcity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <radialGradient id="altglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(34,211,238,0.55)"/>
+      <stop offset="100%" stop-color="rgba(34,211,238,0)"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#altbg)"/>
+
+  <!-- sonar rings -->
+  <g fill="none" stroke="rgba(34,211,238,0.16)" stroke-width="1">
+    <ellipse cx="400" cy="330" rx="120" ry="34"/>
+    <ellipse cx="400" cy="330" rx="220" ry="62"/>
+    <ellipse cx="400" cy="330" rx="330" ry="92"/>
+    <ellipse cx="400" cy="330" rx="440" ry="122"/>
+  </g>
+
+  <!-- scan lines -->
+  <g stroke="rgba(56,189,248,0.07)" stroke-width="1">
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+  </g>
+
+  <!-- horizon glow -->
+  <ellipse cx="400" cy="300" rx="300" ry="90" fill="url(#altglow)"/>
+
+  <!-- water line -->
+  <rect x="0" y="318" width="800" height="4" fill="rgba(125,211,252,0.35)"/>
+
+  <!-- floating futuristic town -->
+  <g>
+    <!-- main deck -->
+    <path d="M230 320 L570 320 L540 352 L260 352 Z" fill="#0b3a52" stroke="#22d3ee" stroke-width="1.5"/>
+    <!-- towers -->
+    <path d="M275 320 L275 205 Q300 188 325 205 L325 320 Z" fill="url(#altcity)" opacity="0.85"/>
+    <path d="M340 320 L340 150 Q368 130 396 150 L396 320 Z" fill="url(#altcity)" opacity="0.95"/>
+    <path d="M410 320 L410 190 Q432 174 454 190 L454 320 Z" fill="url(#altcity)" opacity="0.8"/>
+    <path d="M470 320 L470 240 Q492 226 514 240 L514 320 Z" fill="url(#altcity)" opacity="0.7"/>
+    <!-- dome -->
+    <path d="M300 152 Q368 96 436 152" fill="none" stroke="rgba(186,230,253,0.7)" stroke-width="2"/>
+    <ellipse cx="368" cy="152" rx="70" ry="14" fill="rgba(186,230,253,0.12)" stroke="rgba(186,230,253,0.4)" stroke-width="1"/>
+    <!-- windows -->
+    <g fill="#e0f7ff" opacity="0.9">
+      <rect x="288" y="228" width="24" height="4"/><rect x="288" y="248" width="24" height="4"/>
+      <rect x="288" y="268" width="24" height="4"/><rect x="288" y="288" width="24" height="4"/>
+      <rect x="353" y="176" width="30" height="4"/><rect x="353" y="196" width="30" height="4"/>
+      <rect x="353" y="216" width="30" height="4"/><rect x="353" y="236" width="30" height="4"/>
+      <rect x="353" y="256" width="30" height="4"/><rect x="353" y="276" width="30" height="4"/>
+      <rect x="421" y="212" width="22" height="4"/><rect x="421" y="232" width="22" height="4"/>
+      <rect x="421" y="252" width="22" height="4"/><rect x="421" y="272" width="22" height="4"/>
+      <rect x="481" y="260" width="22" height="4"/><rect x="481" y="280" width="22" height="4"/>
+    </g>
+    <!-- antenna -->
+    <line x1="368" y1="130" x2="368" y2="92" stroke="#a5f3fc" stroke-width="2"/>
+    <circle cx="368" cy="88" r="5" fill="#67e8f9"/>
+    <!-- pylons into water -->
+    <g stroke="#155e75" stroke-width="6">
+      <line x1="300" y1="352" x2="300" y2="430"/>
+      <line x1="400" y1="352" x2="400" y2="450"/>
+      <line x1="500" y1="352" x2="500" y2="425"/>
+    </g>
+  </g>
+
+  <!-- Altera sub dock -->
+  <g>
+    <rect x="560" y="336" width="150" height="10" rx="5" fill="#0b3a52" stroke="#22d3ee" stroke-width="1.2"/>
+    <ellipse cx="620" cy="392" rx="66" ry="17" fill="rgba(103,232,249,0.18)" stroke="#67e8f9" stroke-width="1.5"/>
+    <rect x="600" y="384" width="26" height="8" rx="4" fill="#67e8f9" opacity="0.7"/>
+    <line x1="620" y1="346" x2="620" y2="378" stroke="rgba(103,232,249,0.5)" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="635" y="425" font-family="system-ui,sans-serif" font-size="12" fill="rgba(165,243,252,0.7)">ALTERA · DOCK 3</text>
+  </g>
+
+  <!-- leviathans -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M60 240 Q130 210 200 236 Q250 254 300 238" stroke="rgba(14,116,144,0.85)" stroke-width="16"/>
+    <path d="M300 238 Q330 230 344 244" stroke="rgba(14,116,144,0.6)" stroke-width="9"/>
+    <circle cx="120" cy="228" r="3.5" fill="#a5f3fc" stroke="none"/>
+
+    <path d="M520 262 Q620 232 720 262 Q760 276 790 264" stroke="rgba(12,74,110,0.95)" stroke-width="20"/>
+    <path d="M520 262 Q494 256 480 272" stroke="rgba(12,74,110,0.7)" stroke-width="11"/>
+    <circle cx="700" cy="252" r="4" fill="#67e8f9" stroke="none"/>
+
+    <path d="M110 440 Q230 404 360 442" stroke="rgba(8,51,68,1)" stroke-width="26"/>
+    <circle cx="200" cy="424" r="4.5" fill="#22d3ee" stroke="none"/>
+    <circle cx="245" cy="422" r="3" fill="#22d3ee" stroke="none" opacity="0.7"/>
+  </g>
+
+  <!-- plankton -->
+  <g fill="#a5f3fc">
+    <circle cx="90" cy="140" r="2" opacity="0.6"/>
+    <circle cx="180" cy="96" r="1.5" opacity="0.4"/>
+    <circle cx="330" cy="70" r="2" opacity="0.5"/>
+    <circle cx="520" cy="110" r="1.5" opacity="0.4"/>
+    <circle cx="660" cy="76" r="2" opacity="0.6"/>
+    <circle cx="736" cy="160" r="1.5" opacity="0.4"/>
+    <circle cx="60" cy="330" r="2" opacity="0.35"/>
+    <circle cx="760" cy="420" r="2" opacity="0.35"/>
+  </g>
+
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" letter-spacing="4" fill="rgba(165,243,252,0.9)">АЛЬТЕРОВСК</text>
+  <text x="400" y="54" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" letter-spacing="2" fill="rgba(103,232,249,0.55)">ЗАПАДНЫЙ ОСТРОВ · СЕКТОР ЛЕВИАФАНОВ · ВЕРФИ «АЛЬТЕРА»</text>
+</svg>

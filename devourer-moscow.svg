@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <radialGradient id="eyeGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="rgba(239,68,68,0.4)"/>
+      <stop offset="100%" stop-color="rgba(239,68,68,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <!-- Moscow skyline silhouette -->
+  <rect x="150" y="220" width="30" height="120" rx="2" fill="#0f1629"/>
+  <rect x="190" y="180" width="25" height="160" rx="2" fill="#111a30"/>
+  <rect x="230" y="200" width="35" height="140" rx="2" fill="#0f1629"/>
+  <!-- Kremlin tower -->
+  <rect x="340" y="100" width="40" height="240" fill="#141e38"/>
+  <polygon points="340,100 360,50 380,100" fill="#141e38"/>
+  <circle cx="360" cy="68" r="6" fill="#ef4444" opacity="0.7"/>
+  <rect x="395" y="160" width="50" height="180" rx="3" fill="#10182c"/>
+  <rect x="460" y="190" width="28" height="150" rx="2" fill="#0f1629"/>
+  <rect x="500" y="210" width="35" height="130" rx="2" fill="#111a30"/>
+  <rect x="550" y="230" width="30" height="110" rx="2" fill="#0f1629"/>
+  <rect x="600" y="200" width="25" height="140" rx="2" fill="#10182c"/>
+  <!-- MKAD ring -->
+  <ellipse cx="400" cy="380" rx="250" ry="30" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.3" stroke-dasharray="20 10"/>
+  <!-- Glowing eye in center -->
+  <circle cx="400" cy="250" r="35" fill="url(#eyeGlow)"/>
+  <circle cx="400" cy="250" r="18" fill="#ef4444" opacity="0.8"/>
+  <circle cx="400" cy="250" r="8" fill="#1a1a2e"/>
+  <circle cx="396" cy="246" r="3" fill="white" opacity="0.5"/>
+  <!-- Tentacles / metro lines -->
+  <path d="M400 268 Q350 350 200 420" fill="none" stroke="#ef4444" stroke-width="2" opacity="0.4"/>
+  <path d="M400 268 Q450 350 600 410" fill="none" stroke="#ef4444" stroke-width="2" opacity="0.25"/>
+  <path d="M400 268 Q300 360 150 400" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.3"/>
+  <!-- Label -->
+  <text x="400" y="455" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="800" fill="#fca5a5">СУЩНОСТЬ 003-ГГ</text>
+  <text x="400" y="482" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#f87171">ПОЖИРАТЕЛЬ · ГИГАОРГАНИЗМ · МОСКВА</text>
+</svg>

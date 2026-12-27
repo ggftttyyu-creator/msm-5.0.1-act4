@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="АРХИВ-МСМ v5.0.0 · Спин-офф · Мытищинский Архив. Летняя кампания 2026.">
+  <title>АРХИВ-МСМ v5.0.0 · Мытищинская Аномальная Вселенная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  
+  <!-- 🚨 DANGER BANNER -->
+  <div class="danger-banner" id="dangerBanner">⚠️ DANGEROUS · АВАРИЙНЫЙ РЕЖИМ · DANGEROUS ⚠️</div>
+<div class="bubbles-layer" aria-hidden="true">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+  </div>
+
+  <!-- ====== macOS v5.0.1 ====== -->
+  <div class="macosv5-overlay" id="macosv5Overlay"></div>
+  <div class="macosv5-panel" id="macosv5Panel">
+    <div class="macosv5-desktop" id="macosv5Desktop">
+
+      <!-- Menu Bar -->
+      <div class="macosv5-menubar">
+        <div class="macosv5-menubar-left">
+          <span class="menubar-apple">🍎</span>
+          <span class="menubar-item">Finder</span>
+          <span class="menubar-item">Файл</span>
+          <span class="menubar-item">Правка</span>
+          <span class="menubar-item">Вид</span>
+          <span class="menubar-item">Окно</span>
+          <span class="menubar-item">Помощь</span>
+        </div>
+        <div class="macosv5-menubar-right">
+          <span class="menubar-item" id="macosv5Clock">--</span>
+          <span class="menubar-item">🔊</span>
+          <span class="menubar-item">📶</span>
+          <span class="menubar-item" style="color:#34d399">🔋 100%</span>
+        </div>
+      </div>
+
+      <!-- Desktop Icons -->
+      <div class="macosv5-desktop-icons">
+        <div class="desktop-icon-v5" data-open="finder"><div class="desktop-icon-img-v5">📁</div><span>Macintosh HD</span></div>
+        <div class="desktop-icon-v5" data-open="finder"><div class="desktop-icon-img-v5">📂</div><span>Документы МСМ</span></div>
+        <div class="desktop-icon-v5" data-open="gallery"><div class="desktop-icon-img-v5">🖼️</div><span>Галерея</span></div>
+        <div class="desktop-icon-v5" data-open="musicplayer"><div class="desktop-icon-img-v5">🎵</div><span>Музыка</span></div>
+        <div class="desktop-icon-v5" data-open="settings"><div class="desktop-icon-img-v5">⚙️</div><span>Настройки</span></div>
+      </div>
+
+      <!-- Windows Stack -->
+      <div class="macosv5-windows" id="macosv5Windows">
+
+        <!-- Finder -->
+        <div class="macosv5-window" id="win-finder-v5" data-win="finder" style="top:42px;left:60px;width:540px;height:400px;">
+          <div class="win-titlebar-v5"><div class="win-traffic-v5"><span class="win-close-v5"></span><span class="win-min-v5"></span><span class="win-max-v5"></span></div><span class="win-title-v5">📁 Документы МСМ</span></div>
+          <div class="win-toolbar-v5"><span class="tb-btn-v5">⬅</span><span class="tb-btn-v5">➡</span><span class="tb-path-v5">📁 Macintosh HD ▸ Пользователи ▸ msm ▸ Документы</span></div>
+          <div class="win-sidebar-v5">
+            <div class="sidebar-item-v5 active">📁 Документы МСМ</div>
+            <div class="sidebar-item-v5">📁 Загрузки</div>
+            <div class="sidebar-item-v5">📁 Рабочий стол</div>
+            <div class="sidebar-item-v5">🖼️ Галерея</div>
+            <div class="sidebar-item-v5">🎵 Музыка</div>
+          </div>
+          <div class="win-content-v5" id="finderContentV5"></div>
+        </div>
+
+        <!-- Gallery -->
+        <div class="macosv5-window" id="win-gallery-v5" data-win="gallery" style="top:38px;left:100px;width:640px;height:460px;">
+          <div class="win-titlebar-v5"><div class="win-traffic-v5"><span class="win-close-v5"></span><span class="win-min-v5"></span><span class="win-max-v5"></span></div><span class="win-title-v5">🖼️ Галерея — Мои изображения</span></div>
+          <div class="win-toolbar-v5">
+            <span class="tb-btn-v5">⬅</span><span class="tb-btn-v5">➡</span>
+            <span class="tb-path-v5">🖼️ Macintosh HD ▸ Пользователи ▸ msm ▸ Галерея</span>
+            <button class="gallery-add-btn" id="btnGalleryAddUrl">+ URL</button>
+            <button class="gallery-add-btn" id="btnGalleryAddFile">📁</button>
+            <input type="file" id="galleryFileInput" accept="image/*" style="display:none">
+            <input type="text" id="galleryUrlInput" placeholder="URL картинки..." style="display:none;position:absolute">
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+
+        <!-- Gallery Lightbox -->
+        <div class="gallery-lightbox" id="galleryLightbox" style="display:none">
+          <div class="gallery-lightbox-close" id="galleryLbClose">✕</div>
+          <div class="gallery-lightbox-nav gallery-lb-prev" id="galleryLbPrev">‹</div>
+          <img src="" alt="" id="galleryLbImg">
+          <div class="gallery-lightbox-nav gallery-lb-next" id="galleryLbNext">›</div>
+          <div class="gallery-lightbox-name" id="galleryLbName"></div>
+        </div>
+
+        <!-- Music Player -->
+        <div class="macosv5-window" id="win-musicplayer-v5" data-win="musicplayer" style="top:60px;left:260px;width:420px;height:470px;">
+          <div class="win-titlebar-v5"><div class="win-traffic-v5"><span class="win-close-v5"></span><span class="win-min-v5"></span><span class="win-max-v5"></span></div><span class="win-title-v5">🎵 Музыка</span></div>
+          <div class="music-player-v5">
+            <div class="music-cover-v5" id="musicCoverV5">🎵</div>
+            <div class="music-info-v5"><div class="music-title-v5" id="musicTitleV5">Не играет</div><div class="music-artist-v5" id="musicArtistV5">Добавьте трек</div></div>
+            <div class="music-progress-v5"><span id="musicCurV5">0:00</span><input type="range" id="musicSeekV5" min="0" max="100" value="0" class="music-seek-v5"><span id="musicDurV5">0:00</span></div>
+            <div class="music-controls-v5"><button class="music-btn-v5" id="btnPrevV5">⏮</button><button class="music-btn-v5 music-btn-play-v5" id="btnPlayV5">▶️</button><button class="music-btn-v5" id="btnNextV5">⏭</button></div>
+            <div class="music-volume-v5"><span>🔈</span><input type="range" id="musicVolumeV5" min="0" max="100" value="70"><span>🔊</span></div>
+            <div class="music-playlist-v5" id="musicPlaylistV5"></div>
+            <div class="music-add-v5"><input type="text" id="musicUrlInputV5" placeholder="Ссылка на .mp3"><input type="file" id="musicFileInputV5" accept="audio/*" style="display:none"><button class="music-btn-v5" id="btnAddUrlV5">+ URL</button><button class="music-btn-v5" id="btnAddFileV5">📁 Файл</button></div>
+          </div>
+        </div>
+
+        <!-- Settings -->
+        <div class="macosv5-window" id="win-settings-v5" data-win="settings" style="top:70px;left:160px;width:460px;height:420px;">
+          <div class="win-titlebar-v5"><div class="win-traffic-v5"><span class="win-close-v5"></span><span class="win-min-v5"></span><span class="win-max-v5"></span></div><span class="win-title-v5">⚙️ Настройки macOS v5.0.1</span></div>
+          <div class="settings-panel-v5">
+            <h3>🖼️ Встроенные обои</h3>
+            <div class="wallpaper-grid-v5">
+              <div class="wallpaper-thumb wp-thumb-v5 active" data-wp="default" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)"><span>По умолчанию</span></div>
+              <div class="wallpaper-thumb wp-thumb-v5" data-wp="aero" style="background:linear-gradient(135deg,#7ec8f8,#b8e4fc,#a7f3d0)"><span>Frutiger Aero</span></div>
+              <div class="wallpaper-thumb wp-thumb-v5" data-wp="sunset" style="background:linear-gradient(135deg,#f97316,#ef4444,#7c3aed)"><span>Закат</span></div>
+              <div class="wallpaper-thumb wp-thumb-v5" data-wp="matrix" style="background:#0a0a0a"><span style="color:#0f0;font-family:monospace">Матрица</span></div>
+              <div class="wallpaper-thumb wp-thumb-v5" data-wp="ocean" style="background:linear-gradient(135deg,#1e3a5f,#0d1b2a,#0a1620)"><span>Океан</span></div>
+              <div class="wallpaper-thumb wp-thumb-v5" data-wp="forest" style="background:linear-gradient(135deg,#064e3b,#047857,#10b981)"><span>Лес</span></div>
+            </div>
+            <h3 style="margin-top:16px;">🌐 Кастомные обои</h3>
+            <div class="wallpaper-grid-v5" id="customWpGridV5"></div>
+            <div class="wp-add-row"><input type="text" id="wpUrlInputV5" placeholder="URL картинки для обоев..."><input type="file" id="wpFileInputV5" accept="image/*" style="display:none"><button class="music-btn-v5" id="btnAddWpUrlV5">+ URL</button><button class="music-btn-v5" id="btnAddWpFileV5">📁 Файл</button></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dock -->
+      <div class="macosv5-dock" id="macosv5Dock">
+        <div class="dock-item-v5 active" data-open="finder" title="Finder"><span class="dock-icon-v5">📁</span></div>
+        <div class="dock-item-v5" data-open="gallery" title="Галерея"><span class="dock-icon-v5">🖼️</span></div>
+        <div class="dock-item-v5" data-open="musicplayer" title="Музыка"><span class="dock-icon-v5">🎵</span></div>
+        <div class="dock-item-v5" data-open="settings" title="Настройки"><span class="dock-icon-v5">⚙️</span></div>
+        <div class="dock-sep-v5"></div>
+        <div class="dock-item-v5" id="dockTrashV5" title="Корзина"><span class="dock-icon-v5">🗑️</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="macosv5-trigger" id="macosv5Trigger" title="macOS v5.0.1"><span>💻</span></div>
+
+  <!-- ====== Терминал МСМ ====== -->
+  <div class="terminal-shell">
+    <header class="archive-header">
+      <div class="header-brand">
+        <div class="brand-icon" aria-hidden="true">🛡️</div>
+        <div class="brand-text"><h1>АРХИВ · МСМ</h1><p class="subtitle">Оперативный терминал v5.0.0 · Летняя кампания</p></div>
+      </div>
+      <div class="header-controls">
+        <div class="theme-controls">
+        <div class="theme-toggle" id="themeToggle" title="Тема" role="switch" tabindex="0"><span class="toggle-icon">☀️</span><div class="toggle-track"><div class="toggle-thumb"></div></div><span class="toggle-icon">🌙</span></div>
+        <div class="danger-toggle" id="dangerToggle" title="Аварийный режим" role="switch" tabindex="0"><span class="toggle-icon">🟢</span><div class="toggle-track danger-track"><div class="toggle-thumb danger-thumb"></div></div><span class="toggle-icon">🚨</span></div>
+      </div>
+        <div class="header-status"><div class="status-indicator"><span class="status-dot" id="statusDot"></span><span id="statusLabel">ВСЕ СИСТЕМЫ АКТИВНЫ</span></div><span class="clearance-badge">ДОПУСК: ЛЕТО</span><span id="headerClock">--:--:--</span></div>
+      </div>
+    </header>
+    <nav class="tabs-bar" id="tabsBar"></nav>
+    <main class="archive-main">
+      <section class="cards-panel"><div class="panel-header"><h2 id="panelHeading">📋 Картотека</h2><span class="counter" id="cardCounter">0 записей</span></div><div class="location-grid" id="locationGrid"></div></section>
+      <article class="article-panel" id="articlePanel"><div class="article-placeholder" id="articlePlaceholder"><div class="placeholder-icon">🏖️</div><p class="placeholder-text">Выберите запись для просмотра</p><p class="placeholder-hint">Кликните по карточке</p></div><div class="article-content" id="articleContent" style="display:none;"></div></article>
+    </main>
+    <footer class="archive-footer"><div class="footer-left"><span>📍 ВСЕ ТОЧКИ ПРИСУТСТВИЯ</span><span>·</span><span>МСМ</span></div><div class="footer-right"><span id="footerLoadTime">Загрузка: --</span><span>·</span><span>АРХИВ-МСМ · msm-archive © 2026</span></div></footer>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/macosv5.js"></script>
+
+  <!-- Glitch overlays for danger mode -->
+  <div class="glitch-scanlines" id="glitchScanlines"></div>
+  <div class="glitch-bars" id="glitchBars"><span></span><span></span><span></span></div>
+
+  <!-- Danger mode laggy cursor -->
+  <div class="danger-cursor" id="dangerCursor"></div>
+</body>
+</html>

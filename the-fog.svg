@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a5568"/>
+      <stop offset="100%" stop-color="#1a202c"/>
+    </linearGradient>
+    <radialGradient id="fogGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="rgba(180,200,220,0.25)"/>
+      <stop offset="70%" stop-color="rgba(140,160,180,0.08)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Fog layers -->
+  <ellipse cx="400" cy="250" rx="350" ry="180" fill="url(#fogGlow)"/>
+  <ellipse cx="300" cy="200" rx="200" ry="100" fill="rgba(200,210,220,0.12)"/>
+  <ellipse cx="550" cy="300" rx="220" ry="120" fill="rgba(180,195,210,0.1)"/>
+  <ellipse cx="400" cy="280" rx="280" ry="140" fill="rgba(190,205,215,0.08)"/>
+  <!-- shadowy figures in fog -->
+  <ellipse cx="250" cy="280" rx="25" ry="60" fill="rgba(0,0,0,0.3)"/>
+  <ellipse cx="520" cy="290" rx="20" ry="55" fill="rgba(0,0,0,0.25)"/>
+  <ellipse cx="600" cy="270" rx="18" ry="50" fill="rgba(0,0,0,0.2)"/>
+  <!-- text -->
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="800" fill="rgba(200,210,220,0.4)" letter-spacing="8">THE FOG</text>
+  <text x="400" y="155" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="rgba(180,195,210,0.3)" letter-spacing="6">IS COMING</text>
+  <text x="400" y="440" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#cbd5e0">СУЩНОСТЬ 002-ТМ</text>
+  <text x="400" y="470" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#94a3b8">ФОГИ · ТУМАННАЯ МНОЖЕСТВЕННАЯ</text>
+</svg>

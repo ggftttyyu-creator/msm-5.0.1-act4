@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="aerosky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ec8f8"/>
+      <stop offset="60%" stop-color="#b8e4fc"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.6)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.2)"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#aerosky)"/>
+  <!-- Sun -->
+  <circle cx="650" cy="80" r="45" fill="#fbbf24" opacity="0.7"/>
+  <circle cx="650" cy="80" r="55" fill="#fbbf24" opacity="0.15"/>
+  <!-- Clouds -->
+  <ellipse cx="200" cy="90" rx="70" ry="25" fill="white" opacity="0.7"/>
+  <ellipse cx="250" cy="80" rx="50" ry="20" fill="white" opacity="0.6"/>
+  <ellipse cx="160" cy="85" rx="40" ry="18" fill="white" opacity="0.5"/>
+  <ellipse cx="500" cy="110" rx="60" ry="20" fill="white" opacity="0.5"/>
+  <!-- Frutiger Aero buildings -->
+  <rect x="80" y="250" width="90" height="150" rx="10" fill="url(#building)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="90" y="265" width="30" height="25" rx="5" fill="rgba(52,211,153,0.3)"/>
+  <rect x="130" y="265" width="30" height="25" rx="5" fill="rgba(52,211,153,0.3)"/>
+  <!-- green terrace -->
+  <rect x="78" y="248" width="94" height="14" rx="6" fill="#34d399" opacity="0.6"/>
+
+  <rect x="220" y="200" width="100" height="200" rx="12" fill="url(#building)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="232" y="215" width="35" height="28" rx="5" fill="rgba(56,189,248,0.3)"/>
+  <rect x="275" y="215" width="35" height="28" rx="5" fill="rgba(56,189,248,0.3)"/>
+  <rect x="218" y="198" width="104" height="14" rx="6" fill="#10b981" opacity="0.6"/>
+
+  <rect x="370" y="170" width="110" height="230" rx="14" fill="url(#building)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="385" y="185" width="35" height="28" rx="5" fill="rgba(52,211,153,0.3)"/>
+  <rect x="430" y="185" width="35" height="28" rx="5" fill="rgba(52,211,153,0.3)"/>
+  <rect x="368" y="168" width="114" height="14" rx="6" fill="#34d399" opacity="0.6"/>
+
+  <rect x="530" y="230" width="85" height="170" rx="10" fill="url(#building)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="528" y="228" width="89" height="12" rx="5" fill="#10b981" opacity="0.6"/>
+
+  <rect x="660" y="260" width="80" height="140" rx="10" fill="url(#building)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="658" y="258" width="84" height="12" rx="5" fill="#34d399" opacity="0.6"/>
+
+  <!-- Fountain -->
+  <circle cx="400" cy="400" r="40" fill="rgba(56,189,248,0.15)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <ellipse cx="400" cy="395" rx="35" ry="20" fill="rgba(56,189,248,0.25)"/>
+  <!-- water spout -->
+  <path d="M400 400 Q390 340 400 320 Q410 340 400 400" fill="#7dd3fc" opacity="0.4"/>
+
+  <!-- Bubbles everywhere -->
+  <circle cx="150" cy="180" r="12" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <circle cx="300" cy="150" r="8" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <circle cx="500" cy="170" r="10" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+  <circle cx="700" cy="200" r="9" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <circle cx="200" cy="350" r="7" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <circle cx="600" cy="370" r="11" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+
+  <!-- Label -->
+  <text x="400" y="470" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#0f2b3d">МЫТИЩИ · ГОРОД ЧИСТОТЫ</text>
+  <text x="400" y="492" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#3b697d">FRUTIGER AERO · ВЕЧНОЕ ЛЕТО</text>
+</svg>

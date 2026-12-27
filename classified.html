@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЗАКРЫТЫЙ АРХИВ · МСМ · ГРИФ: ОМЕГА</title>
+  <style>
+    /* ============================================================
+       ЗАКРЫТЫЙ АРХИВ МСМ · ГРИФ: ОМЕГА · ДОСТУП: КОМАНДНЫЙ СОСТАВ
+       То, что скрыто от Мойдодыра
+       ============================================================ */
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;700&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #020508;
+      --panel: #060c14;
+      --border: #0d1a28;
+      --text: #8090a0;
+      --text-bright: #b0c0d0;
+      --accent: #38bdf8;
+      --accent-dim: #0e3a5c;
+      --red: #ef4444;
+      --red-dim: #3b0a0a;
+      --green: #22c55e;
+      --green-dim: #0a2e10;
+      --amber: #f59e0b;
+      --amber-dim: #3d1f00;
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+      background: repeating-linear-gradient(
+        0deg, transparent, transparent 2px, rgba(0,0,0,0.06) 2px, rgba(0,0,0,0.06) 3px
+      );
+    }
+
+    /* ---- TOP SECRET BANNER ---- */
+    .top-secret-banner {
+      position: sticky; top: 0; z-index: 100;
+      background: repeating-linear-gradient(90deg, #1a0000 0px, #1a0000 30px, #2d0000 30px, #2d0000 60px);
+      color: #ff4444;
+      text-align: center;
+      padding: 6px 0;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      border-bottom: 2px solid #ff0000;
+      animation: bannerPulse 2s ease-in-out infinite;
+    }
+    @keyframes bannerPulse {
+      0%, 100% { border-bottom-color: #cc0000; }
+      50%      { border-bottom-color: #ff4444; }
+    }
+
+    /* ---- MAIN CONTAINER ---- */
+    .archive-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* ---- HEADER ---- */
+    .archive-header {
+      text-align: center;
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .archive-header .logo {
+      font-size: 2.5rem;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 0 12px rgba(255,0,0,0.4));
+    }
+    .archive-header h1 {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--red);
+      letter-spacing: 0.1em;
+      margin-bottom: 4px;
+    }
+    .archive-header .subtitle {
+      font-size: 0.65rem;
+      color: rgba(255,100,100,0.6);
+      letter-spacing: 0.2em;
+    }
+    .clearance-grid {
+      display: flex; justify-content: center; gap: 16px; margin-top: 14px;
+    }
+    .clearance-badge {
+      padding: 3px 12px; border-radius: 999px;
+      font-size: 0.55rem; font-weight: 700; letter-spacing: 0.15em;
+      border: 1px solid;
+    }
+    .clearance-omega { color: #ff4444; background: rgba(255,0,0,0.08); border-color: rgba(255,50,50,0.3); }
+    .clearance-cmd   { color: #f59e0b; background: rgba(245,158,11,0.06); border-color: rgba(245,158,11,0.25); }
+    .clearance-off   { color: #38bdf8; background: rgba(56,189,248,0.05); border-color: rgba(56,189,248,0.2); }
+
+    /* ---- SECTION ---- */
+    .doc-section {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    .doc-section::before {
+      content: '';
+      position: absolute; top: 0; left: 0; width: 3px; height: 100%;
+      background: var(--red);
+      opacity: 0.5;
+    }
+    .doc-section.doc-green::before { background: var(--green); }
+    .doc-section.doc-amber::before { background: var(--amber); }
+    .doc-section.doc-blue::before { background: var(--accent); }
+
+    .doc-section .section-id {
+      font-size: 0.55rem; color: rgba(255,100,100,0.5); letter-spacing: 0.15em; margin-bottom: 6px;
+    }
+    .doc-section h2 {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.85rem; font-weight: 700; color: var(--text-bright);
+      margin-bottom: 10px; letter-spacing: 0.03em;
+    }
+    .doc-section p {
+      margin-bottom: 8px; font-size: 0.68rem; line-height: 1.9;
+    }
+    .doc-section .highlight {
+      color: var(--red); font-weight: 600;
+    }
+    .doc-section .green-highlight {
+      color: var(--green); font-weight: 600;
+    }
+    .doc-section .amber-highlight {
+      color: var(--amber); font-weight: 600;
+    }
+
+    /* Redacted text */
+    .redacted {
+      background: #1a0a0a; color: transparent; padding: 0 4px; border-radius: 2px;
+      user-select: none;
+    }
+    .redacted:hover { color: var(--red); background: transparent; }
+
+    /* Code block */
+    .code-block {
+      background: #02060a; border: 1px solid var(--border); border-radius: 6px;
+      padding: 12px 14px; margin: 10px 0; font-size: 0.62rem; overflow-x: auto;
+      color: #6080a0;
+    }
+    .code-block .comment { color: #3a5060; }
+    .code-block .keyword { color: #38bdf8; }
+    .code-block .string  { color: #22c55e; }
+    .code-block .danger  { color: #ef4444; }
+
+    /* Timeline */
+    .timeline {
+      position: relative; padding-left: 20px; margin: 12px 0;
+    }
+    .timeline::before {
+      content: ''; position: absolute; left: 6px; top: 0; bottom: 0;
+      width: 1px; background: var(--border);
+    }
+    .timeline-item {
+      position: relative; margin-bottom: 14px; padding-left: 16px;
+    }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -16px; top: 5px;
+      width: 7px; height: 7px; border-radius: 50%; background: var(--red);
+    }
+    .timeline-item .tl-date {
+      font-size: 0.55rem; color: rgba(255,100,100,0.5); letter-spacing: 0.1em;
+    }
+    .timeline-item .tl-text {
+      font-size: 0.65rem; line-height: 1.8;
+    }
+
+    /* Footer */
+    .archive-footer {
+      text-align: center; padding: 20px; border-top: 1px solid var(--border);
+      margin-top: 20px; font-size: 0.55rem; color: rgba(255,255,255,0.2);
+      letter-spacing: 0.1em;
+    }
+    .archive-footer a { color: var(--accent); text-decoration: none; }
+    .archive-footer a:hover { text-decoration: underline; }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+    /* Glitch effect on hover for certain elements */
+    .glitch-text {
+      display: inline-block; position: relative;
+    }
+    .glitch-text:hover {
+      animation: glitchText 0.3s steps(2) infinite;
+    }
+    @keyframes glitchText {
+      0%, 100% { transform: translate(0); }
+      50%      { transform: translate(-1px, 0.5px); }
+    }
+
+    /* Print button */
+    .print-btn {
+      position: fixed; bottom: 16px; right: 16px; z-index: 200;
+      background: rgba(255,0,0,0.1); border: 1px solid rgba(255,50,50,0.2);
+      color: var(--red); border-radius: 8px; padding: 8px 16px;
+      font-size: 0.6rem; font-family: inherit; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .print-btn:hover { background: rgba(255,0,0,0.2); border-color: rgba(255,50,50,0.4); }
+
+    @media print {
+      body::before { display: none; }
+      .top-secret-banner { background: #ff0000; color: #000; }
+    }
+
+    @media (max-width: 600px) {
+      .archive-container { padding: 12px 10px; }
+      .doc-section { padding: 14px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- БАННЕР -->
+  <div class="top-secret-banner">⚠️ ЗАКРЫТЫЙ АРХИВ · ГРИФ: ОМЕГА · ДОСТУП: КОМАНДНЫЙ СОСТАВ · СКРЫТО ОТ МОЙДОДЫРА ⚠️</div>
+
+  <div class="archive-container">
+
+    <!-- ЗАГОЛОВОК -->
+    <div class="archive-header">
+      <div class="logo">🛡️</div>
+      <h1>АРХИВ МСМ · ЗАКРЫТЫЙ СЕКТОР</h1>
+      <div class="subtitle">СЕРВЕРА 4.7.2 · ВРЕМЯ НАРАБОТКИ: ████ ДНЕЙ · ПАРОЛЬ ПРИНЯТ</div>
+      <div class="clearance-grid">
+        <span class="clearance-badge clearance-omega">Ω ОМЕГА</span>
+        <span class="clearance-badge clearance-cmd">КОМАНДНЫЙ</span>
+        <span class="clearance-badge clearance-off">СКРЫТО ОТ 001-ЛК</span>
+      </div>
+    </div>
+
+    <!-- СЕКЦИЯ 1: ЧТО ТАКОЕ МСМ -->
+    <div class="doc-section">
+      <div class="section-id">[ДОКУМЕНТ #001-OMG] · УРОВЕНЬ: ОМЕГА</div>
+      <h2>ЧТО ТАКОЕ МСМ НА САМОМ ДЕЛЕ</h2>
+      <p>Межпространственная Служба Мониторинга была основана <span class="highlight">ЗАДОЛГО ДО МОЙДОДЫРА</span>. Официальная история гласит, что МСМ создана для наблюдения за аномалиями. Это правда. Но не вся.</p>
+      <p>Настоящая цель МСМ, зафиксированная в уставе от <span class="redacted">██.██.2018</span>: <span class="highlight">«СДЕРЖИВАНИЕ И, ПРИ НЕОБХОДИМОСТИ, УНИЧТОЖЕНИЕ СУЩНОСТИ 001-ЛК»</span>. Да. МСМ была создана, чтобы уничтожить Мойдодыра. Ещё до того, как он стал божеством. До того, как он расширил зону влияния. До всего.</p>
+      <p>В 2018 году аналитический отдел МСМ (тогда ещё в Мурино) составил прогноз: локальная аномалия 001-ЛК имеет потенциал к неконтролируемому расширению. Вероятность: 67%. Рекомендация: превентивная нейтрализация. Приказ: <span class="redacted">████████████</span>. Приказ был отклонён вышестоящим командованием. Причина: «недостаточно данных».</p>
+      <p>К 2020 году, когда Фоги активировались массово, было уже поздно. Мойдодыр стал незаменим как защитник Мытищ. Уничтожить его означало уничтожить последнюю защиту. МСМ перешла от плана «нейтрализация» к плану «сдерживание». А после Последней Схватки — к плану «наблюдение и молитва».</p>
+    </div>
+
+    <!-- СЕКЦИЯ 2: ЧТО БЫЛО ДО МОЙДОДЫРА -->
+    <div class="doc-section doc-green">
+      <div class="section-id" style="color:rgba(34,197,94,0.5);">[ДОКУМЕНТ #002-OMG] · УРОВЕНЬ: ОМЕГА</div>
+      <h2>ЧТО БЫЛО ДО МОЙДОДЫРА</h2>
+      <p>До появления Объекта 001-ЛК (~1460 г., according to logs) Мытищи были обычным поселением. Аномалий не было. Фогов не было. Но <span class="green-highlight">что-то было</span>. Сервера 4.7.2 хранят фрагментированные записи, датированные <span class="redacted">████ г. до н.э.</span> — задолго до основания Мытищ. В них упоминается «Великая Сухость» — период, когда вода на планете была scarce, а некая сущность «собирала влагу».</p>
+      <p>Аналитический отдел (закрытый) предполагает: Мойдодыр — не первый. Он — <span class="green-highlight">последний в цепочке санитарных аномалий</span>, существовавших на Земле с доисторических времён. Предыдущие были уничтожены. Или сами ушли. Или были поглощены. Сервера не дают ответа — только намёки. Только обрывки.</p>
+      <div class="code-block">
+        <span class="comment">// ФРАГМЕНТ ЛОГА #4721-A · ДАТА: НЕ УСТАНОВЛЕНА</span><br>
+        <span class="keyword">QUERY:</span> предшественники 001-ЛК<br>
+        <span class="keyword">RESULT:</span> <span class="danger">3 (три) сигнатуры</span><br>
+        <span class="string">  [SIG-ALPHA]</span> — <span class="redacted">████████████</span> — СТАТУС: <span class="danger">УНИЧТОЖЕНА</span><br>
+        <span class="string">  [SIG-BETA]</span>  — «Великий Осушитель» — СТАТУС: <span class="danger">ПОГЛОЩЁН ████</span><br>
+        <span class="string">  [SIG-GAMMA]</span> — <span class="redacted">████████████████████</span> — СТАТУС: <span class="green-highlight">НЕИЗВЕСТЕН</span><br>
+        <span class="comment">// КОНЕЦ ФРАГМЕНТА</span>
+      </div>
+    </div>
+
+    <!-- СЕКЦИЯ 3: ТАЙНАЯ ХРОНОЛОГИЯ -->
+    <div class="doc-section doc-amber">
+      <div class="section-id" style="color:rgba(245,158,11,0.5);">[ДОКУМЕНТ #003-OMG] · УРОВЕНЬ: ОМЕГА</div>
+      <h2>ТАЙНАЯ ХРОНОЛОГИЯ МСМ</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="tl-date">2018 · МАРТ</div>
+          <div class="tl-text">Основание МСМ в Мурино. Первоначальная миссия: <span class="amber-highlight">наблюдение и нейтрализация 001-ЛК</span>. Штат: 12 оперативников. Бюджет: засекречен.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2018 · СЕНТЯБРЬ</div>
+          <div class="tl-text">Первый доклад: «Объект 001-ЛК проявляет признаки расширения сознания. Рекомендация: превентивная нейтрализация». Доклад отклонён. <span class="amber-highlight">Автор доклада уволен через 2 недели</span>. Причина в личном деле: «несоответствие». Настоящая причина: <span class="redacted">████████████</span>.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2019 · НОЯБРЬ</div>
+          <div class="tl-text">Первая точка Фога. МСМ теряет 3 оперативников. <span class="amber-highlight">Мойдодыр впервые демонстрирует способность сдерживать Фог</span>. План нейтрализации заморожен. МСМ переходит к сотрудничеству.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2020 · ИЮНЬ</div>
+          <div class="tl-text">Секретный протокол «Чистый Лист»: в случае неконтролируемого расширения 001-ЛК — <span class="amber-highlight">активация спящего агента</span> в ближайшем окружении Мойдодыра. Агент: <span class="redacted">██████████</span>. Статус: не активирован. Никогда.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2024 · ПОСЛЕДНЯЯ СХВАТКА</div>
+          <div class="tl-text">Протокол «Чистый Лист» отменён. Причина: без Мойдодыра Мытищи не пережили бы Пожирателя. <span class="amber-highlight">МСМ официально признала 001-ЛК не врагом, а необходимым союзником</span>. Но архивы сохранили всё.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- СЕКЦИЯ 4: ТАЙНЫ, СКРЫТЫЕ ОТ МОЙДОДЫРА -->
+    <div class="doc-section">
+      <div class="section-id">[ДОКУМЕНТ #004-OMG] · УРОВЕНЬ: ОМЕГА</div>
+      <h2>ТАЙНЫ, КОТОРЫЕ МОЙДОДЫР НЕ ДОЛЖЕН ЗНАТЬ</h2>
+      
+      <p><span class="highlight">ТАЙНА #1: МОЙДОДЫР НЕ ВСЕМОГУЩ.</span> Его зона влияния конечна — 15 км в естественном состоянии, больше только после расширения. Бассейн Мытищ (11 км на юг) уже вне его досягаемости. Мытищинский Край — тоже. Объект 5 км, приближающийся с востока — Мойдодыр не знает, что это. МСМ знает. МСМ молчит.</p>
+
+      <p><span class="highlight">ТАЙНА #2: ОРДЕН ЧИСТОТЫ БЫЛ СОЗДАН МСМ.</span> Не Мойдодыром. Первые Мочальники были оперативниками МСМ, внедрёнными в окружение 001-ЛК в 2019 году. Их задачей было наблюдение и влияние на решения Мойдодыра. Позже Орден стал независимым — но корни остались. Старейшина Апельсин — бывший аналитик МСМ. Он не признается. Но сервера знают.</p>
+
+      <p><span class="highlight">ТАЙНА #3: ПАРОЛЬ «МЫЛО».</span> Этот пароль был выбран не случайно. Это было кодовое слово операции по нейтрализации 001-ЛК. Операция «Мыло» — план 2018 года. Бюджет: 2.4 млн ракушек. Статус: <span class="redacted">ЗАМОРОЖЕНА НАВСЕГДА</span>. Но пароль остался. Как напоминание. Как предупреждение. Как тихое «мы были готовы».</p>
+
+      <p><span class="highlight">ТАЙНА #4: СЕРВЕРА 4.7.2.</span> Они не просто хранят данные. Они <span class="highlight">ЗАЩИЩАЮТ</span> данные от Мойдодыра. Каждый бит информации зашифрован ключом, основанным на частоте его же вибраций. Мойдодыр не может прочитать эти данные — они для него звучат как белый шум. Ирония: его собственная природа — ключ к тайнам, которые от него скрывают.</p>
+
+      <p><span class="highlight">ТАЙНА #5: МСМ ЗНАЕТ, ЧТО ПРИБЛИЖАЕТСЯ.</span> Объект диаметром ~5 км, замеченный серверами — не просто обломок Земли. Спектральный анализ (проведён тайно, без ведома Мойдодыра) показывает: <span class="redacted">████████████████████████████</span>. Это не камень. Это <span class="redacted">████████</span>. Когда он достигнет Мытищ — всё изменится. МСМ готовится. Мойдодыр не готов. Мойдодыр думает, что просто помоет это.</p>
+    </div>
+
+    <!-- СЕКЦИЯ 5: ЗАКРЫТЫЙ ЧАТ ОПЕРАТИВНИКОВ -->
+    <div class="doc-section doc-blue">
+      <div class="section-id" style="color:rgba(56,189,248,0.5);">[ДОКУМЕНТ #005-OMG] · УРОВЕНЬ: ОМЕГА</div>
+      <h2>ЗАКРЫТЫЙ КАНАЛ СВЯЗИ · ЛОГИ ОПЕРАТИВНИКОВ</h2>
+      <div class="code-block" style="max-height:300px;overflow-y:auto;">
+        <span class="comment">// КАНАЛ: MSM-INTERNAL-07 · ШИФРОВАНИЕ: AES-256 · МОЙДОДЫР НЕ ЧИТАЕТ</span><br><br>
+        
+        <span class="string">[ОП-12]</span> Он опять проверял подошвы на Центральной. Я стоял в очереди. Он посмотрел на меня дольше обычного. <span class="danger">Он знает?</span><br><br>
+        
+        <span class="string">[ОП-04]</span> Не знает. Но чувствует. Аналитики говорят, он научился читать микровыражения. Не нервничай — <span class="keyword">он питается страхом</span>. Буквально. Успокойся.<br><br>
+        
+        <span class="string">[ОП-19]</span> Был в подвале. Сервера показали новую траекторию Объекта. Он ускоряется. <span class="danger">Расчётное время контакта: 4-6 месяцев.</span> Мы должны сказать штабу.<br><br>
+        
+        <span class="string">[ОП-12]</span> Штаб знает. Мойдодыру — ни слова. Если он узнает, что мы скрывали это... <span class="redacted">████████████</span>.<br><br>
+        
+        <span class="string">[ОП-07]</span> Артур тоже знает. Он смотрит на восток чаще обычного. Я видел его вчера на станции Край — он не отводил глаз от горизонта. <span class="keyword">Когда Артур волнуется — нам всем стоит волноваться.</span><br><br>
+        
+        <span class="string">[ОП-04]</span> Волтер принёс вчера в три раза больше молока чем обычно. Антифог не уплывает от берега. Они чувствуют. <span class="danger">Все чувствуют.</span> Кроме него.<br><br>
+        
+        <span class="comment">// КОНЕЦ ЛОГА · КАНАЛ ЗАКРЫТ · ДАННЫЕ СОХРАНЕНЫ</span>
+      </div>
+    </div>
+
+    <!-- СЕКЦИЯ 6: КАК УНИЧТОЖИТЬ МОЙДОДЫРА (ТЕОРИЯ) -->
+    <div class="doc-section">
+      <div class="section-id">[ДОКУМЕНТ #006-OMG] · УРОВЕНЬ: ОМЕГА · СТАТУС: <span style="color:#f59e0b;">НЕАКТУАЛЬНО</span></div>
+      <h2>ПРОТОКОЛ «ЧИСТЫЙ ЛИСТ»: ТЕОРЕТИЧЕСКАЯ НЕЙТРАЛИЗАЦИЯ 001-ЛК</h2>
+      <p style="color:#f59e0b;font-weight:600;">⚠️ ДАННЫЙ ДОКУМЕНТ НЕАКТУАЛЕН. ПРОТОКОЛ ЗАМОРОЖЕН В 2024 ГОДУ. ПРЕДСТАВЛЕН ИСКЛЮЧИТЕЛЬНО В АРХИВНЫХ ЦЕЛЯХ.</p>
+      
+      <p>Теоретическая модель нейтрализации СУЩНОСТИ 001-ЛК, разработанная аналитическим отделом МСМ в 2018–2020 гг.:</p>
+      
+      <p><span class="highlight">МЕТОД 1: ДЕГИДРАЦИЯ.</span> Мойдодыр состоит из воды и мыльного раствора на ~94%. Теоретически, при помещении в среду с нулевой влажностью и температурой >200°C, объект начнёт терять массу. Время полного испарения: ~14 часов. Проблема: негде взять такую среду. Мытохлорск — максимум +38°C. Недостаточно.</p>
+      
+      <p><span class="highlight">МЕТОД 2: ЗВУКОВОЙ РЕЗОНАНС.</span> Частота вибраций Мойдодыра известна — 18 Гц (инфразвук). Теоретически, воздействие противофазой на этой частоте может разрушить структуру объекта. Мощность: расчётная ~200 кВт. Проблема: нет источника такой мощности в архипелаге.</p>
+      
+      <p><span class="highlight">МЕТОД 3: ИЗОЛЯЦИЯ.</span> Перемещение объекта за пределы зоны его влияния (>15 км). Бассейн Мытищ — потенциальная точка. Мытищинский Край — тоже. Проблема: Мойдодыр не покидает Мытищи добровольно. А заставить — некому.</p>
+      
+      <p><span class="highlight">ВЫВОД:</span> нейтрализация 001-ЛК невозможна имеющимися средствами. И — что важнее — <span class="highlight">нежелательна</span>. После Последней Схватки Мойдодыр является единственной защитой Мытищ от внешних угроз. Протокол «Чистый Лист» закрыт. Навсегда. Но сервера помнят.</p>
+    </div>
+
+    <!-- ФУТЕР -->
+    <div class="archive-footer">
+      <p>АРХИВ МСМ · ЗАКРЫТЫЙ СЕКТОР · СЕРВЕРА 4.7.2</p>
+      <p>ПАРОЛЬ: ████████ · ДОСТУП: КОМАНДНЫЙ СОСТАВ · СКРЫТО ОТ 001-ЛК</p>
+      <p style="margin-top:8px;">ВСЕ ПОМНЯТЬ! · <a href="index.html">← ВЕРНУТЬСЯ В АРХИВ</a></p>
+      <p style="margin-top:12px;font-size:0.5rem;opacity:0.3;">МСМ v5.0.1 · ЗАКРЫТЫЙ АРХИВ · ГРИФ: ОМЕГА · НЕ ДЛЯ МОЙДОДЫРА</p>
+    </div>
+
+  </div>
+
+  <button class="print-btn" onclick="window.print()">🖨️ ПЕЧАТЬ</button>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="hqbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2b3d"/>
+      <stop offset="100%" stop-color="#1e4a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hqbg)"/>
+  <!-- Grid lines -->
+  <line x1="0" y1="100" x2="800" y2="100" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="0" y1="200" x2="800" y2="200" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="0" y1="300" x2="800" y2="300" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="0" y1="400" x2="800" y2="400" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="500" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="400" y1="0" x2="400" y2="500" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="500" stroke="rgba(56,189,248,0.1)" stroke-width="1"/>
+  <!-- Shield logo -->
+  <path d="M400 80 L460 130 L460 220 Q400 270 340 220 L340 130 Z" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="400" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="50" font-weight="800" fill="#38bdf8" opacity="0.6">МСМ</text>
+  <!-- Radar circles -->
+  <circle cx="400" cy="330" r="80" fill="none" stroke="rgba(56,189,248,0.15)" stroke-width="1.5"/>
+  <circle cx="400" cy="330" r="50" fill="none" stroke="rgba(56,189,248,0.2)" stroke-width="1.5"/>
+  <circle cx="400" cy="330" r="20" fill="none" stroke="rgba(56,189,248,0.25)" stroke-width="1.5"/>
+  <circle cx="400" cy="330" r="5" fill="#38bdf8" opacity="0.6"/>
+  <!-- Radar sweep -->
+  <path d="M400 330 L400 250 A80 80 0 0 1 480 330" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.3"/>
+  <!-- Blips -->
+  <circle cx="320" cy="310" r="3" fill="#10b981"/>
+  <circle cx="460" cy="290" r="3" fill="#f59e0b"/>
+  <circle cx="430" cy="370" r="3" fill="#ef4444"/>
+  <!-- Label -->
+  <text x="400" y="440" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#d1e8ff">ШТАБ-КВАРТИРА МСМ</text>
+  <text x="400" y="470" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#94a3b8">ОПЕРАТИВНЫЙ ЦЕНТР · ЛЕТНЯЯ КАМПАНИЯ 2026</text>
+</svg>

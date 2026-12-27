@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="gearbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gearbg)"/>
+  <!-- Sun -->
+  <circle cx="400" cy="120" r="50" fill="#fbbf24" opacity="0.5"/>
+  <circle cx="400" cy="120" r="60" fill="#fbbf24" opacity="0.12"/>
+  <!-- Sun rays -->
+  <line x1="400" y1="40" x2="400" y2="55" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="400" y1="185" x2="400" y2="200" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="320" y1="120" x2="335" y2="120" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="465" y1="120" x2="480" y2="120" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <!-- Gear items placed around -->
+  <!-- Sunscreen -->
+  <rect x="120" y="300" width="50" height="90" rx="10" fill="white" stroke="#fbbf24" stroke-width="2"/>
+  <text x="145" y="340" text-anchor="middle" font-size="16" font-weight="800" fill="#f59e0b">SPF</text>
+  <text x="145" y="362" text-anchor="middle" font-size="22" font-weight="800" fill="#ea580c">50+</text>
+  <!-- Detector -->
+  <rect x="230" y="310" width="70" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="265" cy="335" r="15" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="265" cy="335" r="4" fill="#10b981"/>
+  <text x="265" y="385" text-anchor="middle" font-size="10" fill="#1e293b" font-weight="600">СВЕТЛЯЧОК-7</text>
+  <!-- Thermos -->
+  <rect x="370" y="295" width="45" height="75" rx="8" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+  <rect x="375" y="300" width="35" height="25" rx="4" fill="white" opacity="0.5"/>
+  <text x="392" y="318" text-anchor="middle" font-size="10" fill="#0284c7" font-weight="700">☕</text>
+  <text x="392" y="390" text-anchor="middle" font-size="9" fill="#1e293b">ТЕРМОС</text>
+  <!-- Sunglasses -->
+  <path d="M480 320 Q510 310 530 320 Q535 318 530 315 Q510 305 490 315 Z" fill="#1e293b" opacity="0.7"/>
+  <path d="M540 320 Q565 310 585 320 Q590 318 585 315 Q565 305 545 315 Z" fill="#1e293b" opacity="0.7"/>
+  <line x1="530" y1="317" x2="540" y2="317" stroke="#1e293b" stroke-width="2"/>
+  <!-- Marker beacons -->
+  <circle cx="620" cy="330" r="20" fill="#ef4444" opacity="0.3" stroke="#ef4444" stroke-width="2"/>
+  <text x="620" y="335" text-anchor="middle" font-size="14">📍</text>
+  <text x="620" y="365" text-anchor="middle" font-size="10" fill="#1e293b">МАЯЧКИ ×12</text>
+  <!-- Swimsuit -->
+  <text x="700" y="330" text-anchor="middle" font-size="40">🩱</text>
+  <text x="700" y="365" text-anchor="middle" font-size="10" fill="#1e293b">ПЛЯЖ</text>
+  <!-- Label -->
+  <text x="400" y="450" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#92400e">ОБЪЕКТ 202-ЛЭ</text>
+  <text x="400" y="478" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#b45309">ЛЕТНЯЯ ЭКИПИРОВКА ОПЕРАТИВНИКА МСМ</text>
+</svg>
